@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ANIMEDEX">
+  <rect width="64" height="64" rx="14" fill="#15151c"/>
+  <circle cx="32" cy="29" r="19" fill="#d9414e"/>
+  <path d="M19 49 32 15l13 34h-7l-6-17-6 17z" fill="#fff"/>
+  <rect x="15" y="53" width="34" height="3" rx="1.5" fill="#fff" opacity=".85"/>
+</svg>

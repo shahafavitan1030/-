@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | ANIMEDEX</title>
+  <meta name="description" content="על ANIMEDEX: מטרת המאגר והאפשרויות שהוא מציע.">
+  <meta name="theme-color" content="#0b0b0f">
+  <link rel="canonical" href="https://shahafavitan1030.github.io/ANIMEDEX/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ANIMEDEX">
+  <meta property="og:title" content="About | ANIMEDEX">
+  <meta property="og:description" content="על ANIMEDEX: מטרת המאגר והאפשרויות שהוא מציע.">
+  <meta property="og:url" content="https://shahafavitan1030.github.io/ANIMEDEX/about.html">
+  <link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Shippori+Mincho+B1:wght@600;800&display=swap">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script>try { if (localStorage.getItem('animedex:theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}</script>
+  <script src="./assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">דילוג לתוכן</a>
+  <header class="site-header">
+    <nav class="nav container" dir="ltr" aria-label="ניווט ראשי">
+      <a class="brand" href="./index.html">
+        <img src="./assets/images/logo.svg" alt="" width="36" height="36">
+        <span>ANIME<b>DEX</b></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./characters.html">Characters</a></li>
+          <li><a href="./favorites.html">Favorites <span class="badge" data-fav-count hidden></span></a></li>
+          <li><a href="./about.html" aria-current="page">About</a></li>
+          <li><a href="./work.html">Work With Me</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="החלפת מצב כהה/בהיר"><span aria-hidden="true">☾</span></button>
+        <button class="icon-btn hamburger" id="menu-toggle" type="button" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="nav-links"><i></i><i></i><i></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow" lang="ja">紹介</p>
+        <h1 dir="ltr">About ANIMEDEX</h1>
+        <p class="lead">מקום אחד להכיר דמויות אנימה.</p>
+      </div>
+    </section>
+    <section class="section container">
+      <div class="section-title"><span class="kanji" lang="ja" aria-hidden="true">目的</span><div><h2 dir="auto">המטרה</h2></div></div>
+      <p class="prose">ANIMEDEX נבנה כדי להפוך את הגילוי של דמויות אנימה לפשוט ונעים. אפשר לחפש דמות לפי שם, לקרוא עליה, לראות באילו אנימות ומנגות היא מופיעה, לעיין בגלריית תמונות ולשמור את האהובות עליכם.</p>
+      <ul class="cards">
+        <li class="panel"><h3>חיפוש</h3><p>איתור דמויות לפי שם ומיון לפי פופולריות.</p></li>
+        <li class="panel"><h3>עמודי דמות</h3><p>שם ביפנית, כינויים, רקע, אנימות, מנגות ותמונות.</p></li>
+        <li class="panel"><h3>מועדפים</h3><p>אוסף אישי שנשמר בדפדפן, ללא הרשמה.</p></li>
+      </ul>
+    </section>
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-title"><span class="kanji" lang="ja" aria-hidden="true">技術</span><div><h2 dir="auto">HOW IT WAS BUILT</h2></div></div>
+        <ul class="cards"><li class="panel"><span class="tag" dir="ltr">HTML</span><h3 dir="ltr">HTML5</h3><p>מבנה סמנטי ונגיש לכל עמוד.</p></li><li class="panel"><span class="tag" dir="ltr">CSS</span><h3 dir="ltr">CSS3</h3><p>עיצוב רספונסיבי, מצב כהה ובהיר ואנימציות עדינות.</p></li><li class="panel"><span class="tag" dir="ltr">JS</span><h3 dir="ltr">JavaScript</h3><p>Vanilla JavaScript לחיפוש, למועדפים ולניהול המטמון.</p></li><li class="panel"><span class="tag" dir="ltr">API</span><h3 dir="ltr">Jikan API v4</h3><p>מבנה הנתונים של Jikan v4. השירות הציבורי המקורי נסגר ב-2026, ולכן הנתונים נטענים מ-Tenrai, שירות תואם.</p></li><li class="panel"><span class="tag" dir="ltr">GH</span><h3 dir="ltr">GitHub Pages</h3><p>אחסון סטטי מלא, ללא שרת אחורי.</p></li></ul>
+        <p class="credit" dir="ltr">Built by <strong>shahafavitan</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="brand" dir="ltr"><span>ANIME<b>DEX</b></span></p>
+      <nav class="footer-links" dir="ltr" aria-label="ניווט תחתון"><a href="./index.html">Home</a><a href="./characters.html">Characters</a><a href="./favorites.html">Favorites</a><a href="./about.html">About</a><a href="./work.html">Work With Me</a></nav>
+      <p class="muted">אתר מעריצים לא רשמי. הזכויות על הדמויות והתמונות שייכות לבעליהן.</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">יש להפעיל JavaScript כדי להשתמש במאגר.</p></noscript>
+</body>
+</html>

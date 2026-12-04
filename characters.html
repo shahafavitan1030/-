@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Characters | ANIMEDEX</title>
+  <meta name="description" content="חיפוש ועיון בדמויות אנימה לפי שם ופופולריות.">
+  <meta name="theme-color" content="#0b0b0f">
+  <link rel="canonical" href="https://shahafavitan1030.github.io/ANIMEDEX/characters.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ANIMEDEX">
+  <meta property="og:title" content="Characters | ANIMEDEX">
+  <meta property="og:description" content="חיפוש ועיון בדמויות אנימה לפי שם ופופולריות.">
+  <meta property="og:url" content="https://shahafavitan1030.github.io/ANIMEDEX/characters.html">
+  <link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Shippori+Mincho+B1:wght@600;800&display=swap">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script>try { if (localStorage.getItem('animedex:theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}</script>
+  <script src="./assets/js/app.js" defer></script>
+  <script src="./assets/js/characters.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">דילוג לתוכן</a>
+  <header class="site-header">
+    <nav class="nav container" dir="ltr" aria-label="ניווט ראשי">
+      <a class="brand" href="./index.html">
+        <img src="./assets/images/logo.svg" alt="" width="36" height="36">
+        <span>ANIME<b>DEX</b></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./characters.html" aria-current="page">Characters</a></li>
+          <li><a href="./favorites.html">Favorites <span class="badge" data-fav-count hidden></span></a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./work.html">Work With Me</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="החלפת מצב כהה/בהיר"><span aria-hidden="true">☾</span></button>
+        <button class="icon-btn hamburger" id="menu-toggle" type="button" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="nav-links"><i></i><i></i><i></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow" lang="ja">登場人物</p>
+        <h1 dir="ltr">Characters</h1>
+        <p class="lead">חפשו דמות לפי שם באנגלית, למשל Naruto.</p>
+      </div>
+    </section>
+    <section class="section container">
+      <form class="search" id="search-form" role="search">
+        <label class="sr-only" for="search-input">שם הדמות</label>
+        <input id="search-input" name="q" type="search" placeholder="Search characters…" maxlength="60" autocomplete="off" dir="auto">
+        <label class="sr-only" for="sort-select">מיון</label>
+        <select id="sort-select" name="sort">
+          <option value="popular">הכי פופולריות</option>
+          <option value="least">הכי פחות פופולריות</option>
+          <option value="name">לפי שם (A-Z)</option>
+        </select>
+        <button class="btn btn-primary" type="submit">חיפוש</button>
+      </form>
+      <p class="muted results-info" id="results-info" aria-live="polite"></p>
+      <div id="results-status"></div>
+      <div class="grid" id="results-grid"></div>
+      <div class="center"><button class="btn btn-primary" id="load-more" type="button" hidden>Load More</button></div>
+      <nav class="pagination" id="pagination" dir="ltr" aria-label="עמודים"></nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="brand" dir="ltr"><span>ANIME<b>DEX</b></span></p>
+      <nav class="footer-links" dir="ltr" aria-label="ניווט תחתון"><a href="./index.html">Home</a><a href="./characters.html">Characters</a><a href="./favorites.html">Favorites</a><a href="./about.html">About</a><a href="./work.html">Work With Me</a></nav>
+      <p class="muted">אתר מעריצים לא רשמי. הזכויות על הדמויות והתמונות שייכות לבעליהן.</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">יש להפעיל JavaScript כדי להשתמש במאגר.</p></noscript>
+</body>
+</html>
